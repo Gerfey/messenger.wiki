@@ -1,3 +1,7 @@
+**← [[Listeners & Handlers|Listeners-&-Handlers]]** 
+
+***
+
 ### Q: My handler is not called when sending a message. What am I doing wrong?
 A: Make sure of the following points:
 * You have registered the handler via `Builder.RegisterHandler`. If you do not do this, Messenger will not know about your handler, and you will receive a warning `“no handlers registered for message type”` in the logs or an error during `Dispatch`.
@@ -57,3 +61,7 @@ A: Messenger imposes strict requirements on the signatures of the `Handle` metho
 
 ### Q: How to gracefully shut down Messenger?
 A: To stop correctly, you need to cancel the context passed to `messenger.Run(ctx)`. When `ctx.Done()` closes, the `Run` method initiates a stop: it stops all transports (Manager stops their receive cycles) and exits with `ctx.Err() == context.Cancelled` or another reason for closing. In your code, if you run `Run` in goroutine, you can, for example, intercept the signal `OS (SIGINT/SIGTERM)`, call `cancel()`at the context, then wait for `Run` to finish (for example, via `WaitGroup` or `simple pause`). Messenger does not store unsent messages at the exit (except for those that are already in transport). If additional actions are needed upon completion (for example, to wait for all current message processing to complete), you may need to monitor the status yourself (Messenger immediately stops reading new messages, but current processing may still be performed). As a rule, it is enough to call `cancel` and give the application a few seconds to terminate.
+
+***
+
+**← [[Listeners & Handlers|Listeners-&-Handlers]]** 
