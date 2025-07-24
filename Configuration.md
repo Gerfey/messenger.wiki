@@ -1,3 +1,7 @@
+**← [[Quick Start|Quick-Start]]** | **[[Usage Scenarios|Usage-Scenarios]] →**
+
+***
+
 Messenger is configured via a YAML file or programmatically via configuration structures.
 
 The main sections of the configuration and their purpose:
@@ -67,3 +71,7 @@ Here, messages like `messages.OrderCreatedMessage` will be routed through Rabbit
 * `failure_transport` – (optional top-level parameter) the name of the transport to which messages that are not finally delivered after all delays will be sent. If specified, after exhausting the `max_retries` for transports supporting resending, the message will be redirected to the transport specified in the `failure_transport'. This is usually a separate dead letter queue. Make sure that the transport with that name is declared in the `transports' section. If `failure_transport` is not set, messages that are not delivered after all attempts are simply logged as unsuccessful.
 
 To load the configuration, the `config.LoadConfig(path)` function is used in the code. It reads the YAML file, applies Processors (for example, EnvVarProcessor to replace environment variables) and returns the `MessengerConfig` structure. You can programmatically change this structure or generate your own if you do not want to use the file. In addition, with the help of `Processors`, support for default values (via default tags) and environment variables is implemented. For example, you can specify in the config `dsn: ${RABBITMQ_DSN}` – if EnvVarProcessor is present, this value will be replaced with the contents of the environment variable `RABBITMQ_DSN'. The 'cleanenv` library is connected for easy linking of the environment and configuration.
+
+***
+
+**← [[Quick Start|Quick-Start]]** | **[[Usage Scenarios|Usage-Scenarios]] →**
