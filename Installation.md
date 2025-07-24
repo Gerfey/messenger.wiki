@@ -1,3 +1,7 @@
+**← [[Installation|Installation]]** | **[[Quick Start|Quick-Start]] →**
+
+***
+
 **Messenger** is delivered as a Go module. To install it, just run the command:
 ```bash
 go get github.com/Gerfey/messenger
@@ -8,3 +12,7 @@ This command will add the Messenger package to your dependencies. Make sure that
 After that, you can import the package in the code: for example, `import "github.com/gerfey/messenger"` and use its functionality. 
 
 Messenger requires a Go version of at least 1.24 (it is recommended to use the current version of Go).
+
+***
+
+**← [[Installation|Installation]]** | **[[Quick Start|Quick-Start]] →**
