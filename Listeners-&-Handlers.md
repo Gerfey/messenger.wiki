@@ -1,3 +1,7 @@
+**← [[Working with Middleware|Working-with-Middleware]]** | **[[FAQ & Debugging|FAQ-&-Debugging]] →**
+
+***
+
 In the Messenger ecosystem, in addition to message handlers, there are event listeners. They are designed to respond to various events inside Messenger – for example, an attempt to send a message to a transport, a failure to send, etc. The events themselves are represented by structures in the `core/event` package. For example, the following events are defined:
 
 * `SendMessageToTransportsEvent` – occurs before sending a message to the transports. It contains the fields `Envelope` (the message itself and its brands), `TransportNames` (list of transports to be sent to) and `Ctx` (context).
@@ -65,3 +69,7 @@ If the listener returns an `error` (for example, a `func Handle(evt SomeEvent) e
 * **Handler return value**: If the handler returns two values `(result, error)`, Messenger does not use the result directly, but includes it (and its type) in the `HandledStamp` stamp in the message envelope. This is mainly for debugging purposes or, for example, the potential use of the result in the future (at the moment, Messenger does not have a mechanism for delivering the result back to the sender). However, if you call `bus.Dispatch` manually and get an `Envelope` in response, you can extract a `HandledStamp` from it and see the handler result. In normal scenarios, when messages are sent asynchronously, this feature is rarely needed, but it is there.
 
 **To summarize**: `Handlers` contain your business logic and respond to incoming messages, `Listeners` monitor technical events in the exchange system (without interfering with the business logic of messages), and 'Middleware' allow you to implement logic in the process of message delivery and processing (for example, logging, transformations, control flow). By combining them correctly, you can achieve a high level of control over the behavior of the messaging system.
+
+***
+
+**← [[Working with Middleware|Working-with-Middleware]]** | **[[FAQ & Debugging|FAQ-&-Debugging]] →**
