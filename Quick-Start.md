@@ -1,3 +1,7 @@
+**← [[Installation|Installation]]** | **[[Configuration|Configuration]] →**
+
+***
+
 Below is a minimal example of using Messenger, demonstrating the basic steps: defining the message and handler, configuring the configuration, starting the message bus, and sending the message.
 
 1. **Define your message.** A message is a structure containing the data that you want to transmit. For example, let's create a `HelloMessage` structure:
@@ -107,3 +111,7 @@ Received: Hello, World!
 ```
 
 processed by our `HelloHandler'.
+
+***
+
+**← [[Installation|Installation]]** | **[[Configuration|Configuration]] →**
