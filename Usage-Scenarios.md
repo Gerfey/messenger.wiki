@@ -1,3 +1,7 @@
+**← [[Configuration|Configuration]]** | **[[Custom Transports|Custom-Transports]] →**
+
+***
+
 **Messenger** is versatile and can be used in different architectural patterns. 
 
 The following are typical scenarios:
@@ -39,3 +43,7 @@ func (h *QueryHandler) Handle(ctx context.Context, msg *SomeQuery) (*dto.UserDTO
 
 By registering such a handler, Messenger will send messages like `SomeQuery' to the 'query' bus (instead of the default 'commands'). The "query" bus in the config is linked to the "sync" transport, so the "SomeQuery" messages will be processed locally and instantly processed. 
 In this example, commands and status change requests are processed locally and instantly, and events are sent asynchronously.
+
+***
+
+**← [[Configuration|Configuration]]** | **[[Custom Transports|Custom-Transports]] →**
