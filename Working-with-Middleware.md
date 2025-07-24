@@ -1,3 +1,7 @@
+**← [[Custom Transports|Custom-Transports]]** | **[[Listeners & Handlers|Listeners-&-Handlers]] →**
+
+***
+
 Middleware (intermediaries) in Messenger are components that process messages before and/or after basic actions, forming a call chain (pipeline) inside the message bus. Intermediaries can be used to perform cross-sectional tasks: logging, validation, authorization, metrics, etc. applied to each message.
 
 Each message bus has its own middleware chain. By default, Messenger automatically adds three key middleware to the end of each bus chain (in the specified order):
@@ -46,3 +50,7 @@ Here, `logger` is the name under which middleware will be available. This is the
 * **Selective middleware usage.** To ensure middleware is applied only to specific messages, you can inspect the type or content of env.Message() within the Handle method and choose whether to invoke next or return the result right away. Additionally, if you wish to halt further processing (e.g., for a filter), you can omit calling next and simply return nil, nil (or nil, err to signal an error). Returning nil without calling next will prevent subsequent middleware and handlers from processing the message, effectively "consuming" it.
 
 Messenger does not provide ready-made middleware except for the built-in system ones, so developers are free to implement the intermediaries they need. The above `LoggerMiddleware' is a typical template. Other examples are middleware data validation (returns an error if the message fails verification), middleware deduplication, middleware runtime measurements, etc. By registering them and specifying them in the configuration, you can flexibly customize the behavior of each bus to your requirements.
+
+***
+
+**← [[Custom Transports|Custom-Transports]]** | **[[Listeners & Handlers|Listeners-&-Handlers]] →**
