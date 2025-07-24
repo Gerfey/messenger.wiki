@@ -1,4 +1,4 @@
-**← [[Usage Scenarios|Usage-Scenarios]]** | **[Working with Middleware|Working-with-Middleware]] →**
+**← [[Usage Scenarios|Usage-Scenarios]]** | **[[Working with Middleware|Working-with-Middleware]] →**
 
 ***
 
@@ -85,4 +85,4 @@ Adding a custom transport expands Messenger's capabilities without having to for
 
 ***
 
-**← [[Usage Scenarios|Usage-Scenarios]]** | **[Working with Middleware|Working-with-Middleware]] →**
+**← [[Usage Scenarios|Usage-Scenarios]]** | **[[Working with Middleware|Working-with-Middleware]] →**
