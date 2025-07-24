@@ -1,4 +1,4 @@
-**← [[Installation|Installation]]** | **[[Quick Start|Quick-Start]] →**
+**← [[Project Overview|Project-Overview]]** | **[[Quick Start|Quick-Start]] →**
 
 ***
 
@@ -15,4 +15,4 @@ Messenger requires a Go version of at least 1.24 (it is recommended to use the c
 
 ***
 
-**← [[Installation|Installation]]** | **[[Quick Start|Quick-Start]] →**
+**← [[Project Overview|Project-Overview]]** | **[[Quick Start|Quick-Start]] →**
