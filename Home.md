@@ -1,18 +1,11 @@
+# 📘 Messenger – Guide / Руководство
 
-# 📘 Messenger Documentation
-
-Welcome to the Messenger message bus library for Go! This documentation is tailored for developers integrating or extending Messenger (version [v0.6.0](https://github.com/Gerfey/messenger/releases/tag/v0.6.0)) in their applications.
-
----
-
-## 📖 Table of Contents
-
-- [Overview](overview)
-- [Installation](installation)
-- [Quick Start](quick_start)
-- [Configuration](configuration)
-- [Usage Scenarios](usage_scenarios)
-- [Custom Transports](custom_transports)
-- [Middleware](middleware)
-- [Listeners & Handlers](listeners_handlers)
-- [FAQ & Debugging](faq_debugging)
+- [Project Overview](overview.en) / [Обзор проекта](overview.ru)
+- [Installation](installation.en) / [Установка](installation.ru)
+- [Quick Start](quick_start.en) / [Быстрый старт](quick_start.ru)
+- [Configuration](configuration.en) / [Конфигурация](configuration.ru)
+- [Usage Scenarios](usage_scenarios.en) / [Сценарии использования](usage_scenarios.ru)
+- [Custom Transports](custom_transports.en) / [Пользовательские транспорты](custom_transports.ru)
+- [Working with Middleware](middleware.en) / [Работа с Middleware](middleware.ru)
+- [Listeners & Handlers](listeners_handlers.en) / [Добавление и обработка слушателей](listeners_handlers.ru)
+- [FAQ & Debugging](faq_debugging.en) / [FAQ и советы по отладке](faq_debugging.ru)
