@@ -1,3 +1,7 @@
+**← [[Usage Scenarios|Usage-Scenarios]]** | **[Working with Middleware|Working-with-Middleware]] →**
+
+***
+
 In addition to the built-in RabbitMQ and in-memory transports, you can extend Messenger by adding support for your own transport (for example, Kafka, NATS or another message source/recipient). To do this, you need to implement several interfaces and register them before building Messenger:
 
 1. **Implement the transport interface.** In the package `github.com/gerfey/messenger/api `the `Transport` interface is defined (and optionally `RetryableTransport`). The transport must be able to send messages (`Send`), receive messages (`Receive`) and have a name (`Name`). If you support retries, you can also implement `Retry(ctx, env)` and mark the transport as `api.RetryableTransport`. For example, let's simplify and make a transport that writes messages to stdout.:
@@ -78,3 +82,7 @@ when building, Messenger will call your `ConsoleTransportFactory` to create a `c
 5. **Test the new transport.** It is recommended to write a unit test or an example that verifies that your transport integrates correctly: messages are sent/received, retrays (if needed) are triggered, etc.
 
 Adding a custom transport expands Messenger's capabilities without having to fork or modify its code – it's enough to implement several interfaces and register them. Thus, the system can easily adapt to your requirements for queues or message transfer protocols.
+
+***
+
+**← [[Usage Scenarios|Usage-Scenarios]]** | **[Working with Middleware|Working-with-Middleware]] →**
