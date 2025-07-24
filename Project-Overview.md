@@ -1,3 +1,7 @@
+**← [[Documentation|Documentation]]** | **[[Installation|Installation]] →**
+
+***
+
 **Messenger** is a messaging system (message bus) for Go that provides a flexible and extensible architecture for sending and processing messages in both synchronous and asynchronous mode.
 
 The library is inspired by Symfony Messenger and provides a number of key features.: 
@@ -10,3 +14,7 @@ The library is inspired by Symfony Messenger and provides a number of key featur
 These features make Messenger suitable for building microservice communication, implementing event-oriented applications and message queues, as well as CQRS patterns (separation of commands and requests). 
 
 The project is Open Source and distributed under the MIT license, which allows you to freely use it in your Go applications.
+
+***
+
+**← [[Documentation|Documentation]]** | **[[Installation|Installation]] →**
