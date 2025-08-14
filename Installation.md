@@ -4,7 +4,7 @@
 
 **Messenger** is delivered as a Go module. To install it, just run the command:
 ```bash
-go get github.com/Gerfey/messenger
+go get github.com/gerfey/messenger@v0.8.0
 ```
 
 This command will add the Messenger package to your dependencies. Make sure that the module appears in your go.mod file `github.com/gerfey/messenger`. 
