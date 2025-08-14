@@ -27,6 +27,10 @@ func (t *ConsoleTransport) Receive(ctx context.Context, handler func(context.Con
     return ctx.Err()
 }
 
+func (t *Transport) Close() error {
+	return nil
+}
+
 // Optional: implement RetryableTransport
 func (t *ConsoleTransport) Retry(ctx context.Context, env api.Envelope) error {
     // In this example, we simply call Send again
@@ -49,7 +53,7 @@ func (f *ConsoleTransportFactory) Supports(dsn string) bool {
     return strings.HasPrefix(dsn, "console://")
 }
 
-func (f *ConsoleTransportFactory) Create(name string, dsn string, options config.OptionsConfig) (api.Transport, error) {
+func (f *ConsoleTransportFactory) Create(name string, dsn string, options []byte, serializer api.Serializer) (api.Transport, error) {
     // You can extract parameters from DSN or options if necessary
     transport := &ConsoleTransport{name: name}
     return transport, nil
